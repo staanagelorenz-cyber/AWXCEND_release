@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4.29 (build 45) — 2026-12-11
+
+- A quick System scan checks your phone after setup and picks the best mode: Full, Adaptive or Fast. Your XP and progress are the same in every mode. Run it again any time in Settings.
+- Fast mode uses lighter versions of the 3D guide, your buddy, the camera model and the animations. Look for the Light version tag, and tap Try full version anyway if you want the full one.
+- If your phone runs out of memory, the app now reopens by itself instead of closing, and switches to Fast so it does not happen again.
+- The app frees memory you are not using, like the map while it is hidden and pictures you scrolled past.
+- Your buddy's replies are easier to read: short paragraphs, lists for steps, and the parts to take note of highlighted.
+
 ## 1.4.28 (build 44) — 2026-12-03
 
 - Your buddy now reads its replies aloud on Android phones. Phones with less memory use the phone's own voice, so nothing extra is downloaded.

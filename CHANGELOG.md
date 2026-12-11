@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4.30 (build 46) — 2026-12-12
+
+- Strength ranks you can see: every lift earns a tier emblem, from Novice to Monarch, and a STRENGTH RANK UP card shows when you reach a new tier. A smaller step up shows a short note.
+- Rank and strength emblems shine, and a rank number plate (I, II, III...) sits under them.
+- Fairer strength tiers for women. Only you see your own tier adjusted; other players see the standard ladder.
+- Weigh-in: type your weight in lb and your waist in inches if you prefer. It is still saved in kg and cm.
+- The Verified player live check works on weaker cameras: a lighter mode, a tip screen first, a clear message when the camera sees no body, and one easier retry.
+
 ## 1.4.29 (build 45) — 2026-12-11
 
 - A quick System scan checks your phone after setup and picks the best mode: Full, Adaptive or Fast. Your XP and progress are the same in every mode. Run it again any time in Settings.

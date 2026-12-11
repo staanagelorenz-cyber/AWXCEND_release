@@ -1,7 +1,7 @@
 {
-  "versionName": "1.4.29",
-  "versionCode": 45,
-  "released": "2026-12-11",
+  "versionName": "1.4.30",
+  "versionCode": 46,
+  "released": "2026-12-12",
   "apk": "https://github.com/staanagelorenz-cyber/AWXCEND_release/releases/latest/download/AWXCEND.apk",
-  "notes": "Runs smoothly on more phones: a System scan picks Full, Adaptive or Fast, the app reopens itself if memory runs out, and buddy replies are easier to read."
+  "notes": "Strength ranks you can see: tier emblems and a rank-up card for each lift, shining emblems with rank numbers, fairer tiers for women, lb/in on the Weigh-in, and a live check that works on weaker cameras."
 }

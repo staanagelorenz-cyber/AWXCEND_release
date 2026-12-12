@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.4.31 (build 47) — 2026-12-12
+
+- Home shows one Main Quest each day: your plan session, a camera fight if you have no plan, your first workout if you are new, or a recovery card on rest days. Side quests below it (camera fights, open Dungeon gates) give bonus XP.
+- Finishing your plan day shows a Main Quest cleared banner.
+- Your buddy walks you through the app tour: it sits beside each stop, reads each step aloud and glides back to its corner when the tour ends. The speaker button on the tour card quiets the tour only; your buddy voice setting is not changed.
+- Rank numbers show as Roman numerals (III, IV) everywhere, with a clearer serif number under the emblem.
+- The Quests tab is now Arena: side quests and PvP in one place.
+- Fixed: tall tour cards could go past the bottom of the screen, and the notification bell could cover the tour card.
+
 ## 1.4.30 (build 46) — 2026-12-12
 
 - Strength ranks you can see: every lift earns a tier emblem, from Novice to Monarch, and a STRENGTH RANK UP card shows when you reach a new tier. A smaller step up shows a short note.

@@ -1,6 +1,6 @@
 # AWXCEND for Android
 
-**[Download AWXCEND.apk](https://github.com/staanagelorenz-cyber/AWXCEND_release/releases/latest/download/AWXCEND.apk)** · version 1.4.30 (build 46)
+**[Download AWXCEND.apk](https://github.com/staanagelorenz-cyber/AWXCEND_release/releases/latest/download/AWXCEND.apk)** · version 1.4.31 (build 47)
 
 AWXCEND is a gamified fitness app: camera-counted workouts, quests, dungeons, food logging and an AI coach. You can also use it in your browser at [awxcend.com](https://awxcend.com).
 

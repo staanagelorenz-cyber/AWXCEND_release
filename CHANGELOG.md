@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.32 (build 48) — 2026-12-13
+
+- Fixed: on some phones the app closed a few seconds after opening, when it tried to turn on phone notifications (1.4.27 to 1.4.31 were built without the notification service). Phone notifications work again.
+
 ## 1.4.31 (build 47) — 2026-12-12
 
 - Home shows one Main Quest each day: your plan session, a camera fight if you have no plan, your first workout if you are new, or a recovery card on rest days. Side quests below it (camera fights, open Dungeon gates) give bonus XP.

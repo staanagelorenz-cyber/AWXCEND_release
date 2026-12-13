@@ -1,7 +1,7 @@
 {
-  "versionName": "1.4.31",
-  "versionCode": 47,
-  "released": "2026-12-12",
+  "versionName": "1.4.32",
+  "versionCode": 48,
+  "released": "2026-12-13",
   "apk": "https://github.com/staanagelorenz-cyber/AWXCEND_release/releases/latest/download/AWXCEND.apk",
-  "notes": "Your Main Quest: one clear task on Home each day with bonus side quests, a talking tour buddy, Roman rank numerals, and the Quests tab is now Arena."
+  "notes": "Crash fix: on some phones the app closed a few seconds after opening. Phone notifications work again."
 }

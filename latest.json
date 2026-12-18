@@ -1,7 +1,7 @@
 {
-  "versionName": "1.4.32",
-  "versionCode": 48,
-  "released": "2026-12-13",
+  "versionName": "1.4.33",
+  "versionCode": 49,
+  "released": "2026-12-19",
   "apk": "https://github.com/staanagelorenz-cyber/AWXCEND_release/releases/latest/download/AWXCEND.apk",
-  "notes": "Crash fix: on some phones the app closed a few seconds after opening. Phone notifications work again."
+  "notes": "Your buddy outside the app: a panel over YouTube or music to mark sets, run the rest timer, start and finish runs, log food and reply to friends. Ruler and scroll wheel inputs, new rank-up moments and sounds, a Dungeons tab in Arena."
 }

@@ -1,7 +1,8 @@
 # Changelog
 
-## 1.4.33 (build 49) — 2026-12-19
+## 1.4.33 (build 50) — 2026-12-19
 
+- The buddy panel shows weight in lbs when the app is set to lbs.
 - Your buddy outside the app: tap the buddy orb while you use another app (like YouTube) and a small panel opens next to it. Your music keeps playing. Mark sets done, run the rest timer, start, pause and finish a run, log a food you used before, or reply to friends. Choose what the menu shows with the gear.
 - The orb can stay on all the time: Settings, AI buddy, Show the orb, Always.
 - Weight uses a ruler and reps and sets use a scroll wheel. Hold the minus or plus button to change the number faster.

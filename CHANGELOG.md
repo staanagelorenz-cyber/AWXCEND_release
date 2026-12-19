@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.33 (build 51) — 2026-12-19
+
+- Buddy panel: go to the next exercise, drag the rest ring to set the time, see which exercise you are on (Exercise 2 of 4), and pick Walk, Jog, Ruck or Ride before a run.
+
 ## 1.4.33 (build 50) — 2026-12-19
 
 - The buddy panel shows weight in lbs when the app is set to lbs.

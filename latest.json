@@ -1,7 +1,7 @@
 {
   "versionName": "1.4.33",
-  "versionCode": 50,
+  "versionCode": 51,
   "released": "2026-12-19",
   "apk": "https://github.com/staanagelorenz-cyber/AWXCEND_release/releases/latest/download/AWXCEND.apk",
-  "notes": "Your buddy outside the app: a panel over YouTube or music to mark sets, run the rest timer, start and finish runs, log food and reply to friends. Ruler and scroll wheel inputs, new rank-up moments and sounds, a Dungeons tab in Arena. The buddy panel shows lbs when the app uses lbs."
+  "notes": "Your buddy outside the app: a panel over YouTube or music to mark sets, run the rest timer, start and finish runs, log food and reply to friends. Ruler and scroll wheel inputs, new rank-up moments and sounds, a Dungeons tab in Arena. The buddy panel shows lbs, goes to the next exercise, has a draggable rest ring, and lets you pick Walk, Jog, Ruck or Ride."
 }
